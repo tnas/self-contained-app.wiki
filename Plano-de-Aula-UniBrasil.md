@@ -7,6 +7,16 @@
 | :--------: | :-------: | :-------: |
 | Engenharia de Software | Prática Profissional em Programação  | 4º | 
 
+## Ementa da Disciplina
+Projetos de Sistemas para Web: modelo cliente-servidor, padrão MVC, arquitetura em camadas, protocolo http. Linguagens de marcação para Interface com o usuário. Servidores: web, web dinâmico e de aplicação. Linguagens de programação para Internet. Tecnologias de apoio à programação para Internet. Frameworks de programação para Internet.
+
+## Objetivos da Disciplina
+
+### Geral
+Desenvolver a habilidade de produzir aplicações para a Web funcionais, flexíveis e versáteis utilizando tecnologias atuais.
+
+### Específicos
+Desenvolver a capacidade de localizar e avaliar tecnologias atuais e emergentes para o desenvolvimento de aplicações para a Web. Entender o funcionamento de servidores Web e como páginas e aplicações para a Web são servidas. Entender a organização e como se interligam elementos que compõem uma página da Web.
 
 ## Bibliografia Básica
 
