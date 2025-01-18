@@ -40,3 +40,10 @@
 # Servlet Java
 [[/images/java-servlet.png|Jav Servlet]]
 
+[[/images/practice.png|Prática]] **Servlets Na Prática**
+1. Baixar [Aplicação de Exemplo](https://github.com/tnas/self-contained-app/releases/tag/v1.0.0)
+2. Descompactar e executar script `run.bat` (Windows) ou `run.sh` (Linux)
+3. Acessar página com HTML puro [http://localhost:8080/ola](http://localhost:8080/ola)
+4. Acessar página com HTML+CSS [http://localhost:8080/engsoftware/](http://localhost:8080/engsoftware/)
+
+
