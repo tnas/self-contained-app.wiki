@@ -42,7 +42,8 @@
 
 [[/images/practice.png|Prática]] **Servlets Na Prática**
 1. Baixar [Aplicação de Exemplo](https://github.com/tnas/self-contained-app/releases/tag/v1.0.0)
-2. Descompactar e executar script `run.bat` (Windows) ou `run.sh` (Linux)
+2. Descompactar arquivo _self-contained-app-1.0.0.zip_ (`tar -xvf self-contained-app-1.0.0.zip`) 
+3. Executar script `run.bat` (Windows) ou `run.sh` (Linux)
 3. Acessar página com HTML puro [http://localhost:8080/ola](http://localhost:8080/ola)
 4. Acessar página com HTML+CSS [http://localhost:8080/engsoftware/](http://localhost:8080/engsoftware/)
 
