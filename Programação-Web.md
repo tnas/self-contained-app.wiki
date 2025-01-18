@@ -26,5 +26,6 @@
 
 [[/images/html-document.png|Documento Web]]
 
-[[/images/youtube.png|Youtube]] [A Diferenca Entre HTML, CSS e Javascript](https://youtu.be/dVMyDBXcOI4?si=Y9t1VGoUDZI5CXaN)
+[[/images/youtube.png|Youtube]] <a href="https://youtu.be/dVMyDBXcOI4?si=Y9t1VGoUDZI5CXaN" target="_blank">A Diferenca Entre HTML, CSS e Javascript</a>
+
 
