@@ -28,7 +28,7 @@
 
 # Java Web - Servlets
 [[/images/servlets.png|Servlets]]
-[[/images/practice.png|Website]] **CTRL+Clique:** **_Servlet Containers_**
+[[/images/www.png|Website]] **CTRL+Clique:** **_Servlet Containers_**
 - [Apache Tomcat](https://tomcat.apache.org/)
 - [Eclipse Jetty](https://jetty.org/)
 - [Undertow](https://undertow.io/)
