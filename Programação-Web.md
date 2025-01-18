@@ -15,7 +15,7 @@
 [[/images/url.png|URL]]
 
 ***
-[[/images/think.png|Para Pensar]] **www**???
+[[/images/think.png|Para Pensar]] _World Wide Web_
 - Tecnicamente é parte de um subdomínio
 - Identifica que um **servidor web** irá atender a requisição
 - Diferencia os vários tipos de serviços hospedados em um mesmo domínio (_ftp.unibrasil.com.br_)
