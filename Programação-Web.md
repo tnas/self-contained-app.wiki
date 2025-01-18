@@ -15,7 +15,7 @@
 [[/images/url.png|URL]]
 
 ***
-[[/images/think.png|Para Pensar]] **O que WWW significa?**
+[[/images/think.png|Para Pensar]] **WWW*???
 - Identifica que um **servidor web** irá atender a requisição
 - Diferencia os vários tipos de serviços hospedados em um mesmo domínio (_ftp.unibrasil.com.br_)
 - Servidores DNS são capazes de redirecionar _exemplo.com.br_ para _www.exemplo.com.br_
