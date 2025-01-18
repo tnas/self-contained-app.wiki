@@ -3,11 +3,13 @@
 
 # Ativos Cliente-Servidor
 [[/images/ativos-cliente-servidor.png|Ativos da Arquitetura Cliente-Servidor]]
+
 [[/images/practice.png|Prática]] **_Domain Name System_**
 - Tradução **Domínio** -> **Endereço IP**  (Windows/Linux): Comando `nslookup`
 
 # Uniform Resource Locator
 [[/images/url.png|URL]]
+
 [[/images/think.png|Para Pensar]] **_World Wide Web_**
 - Diferencia os vários tipos de serviços hospedados em um mesmo domínio (_ftp.unibrasil.com.br_)
 - Servidores DNS são capazes de redirecionar _exemplo.com.br_ para _www.exemplo.com.br_
@@ -20,6 +22,7 @@
 
 # Documento Web
 [[/images/html-document.png|Documento Web]]
+
 [[/images/youtube.png|Youtube]] **CTLR+Clique**
 - [A Diferenca Entre HTML, CSS e Javascript](https://youtu.be/dVMyDBXcOI4?si=Y9t1VGoUDZI5CXaN)
 
@@ -28,6 +31,7 @@
 
 # Java Web - Servlets
 [[/images/servlets.png|Servlets]]
+
 [[/images/www.png|Website]] **CTRL+Clique:** **_Servlet Containers_**
 - [Apache Tomcat](https://tomcat.apache.org/)
 - [Eclipse Jetty](https://jetty.org/)
