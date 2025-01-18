@@ -1,18 +1,13 @@
 # Modelo Cliente-Servidor
-
 [[/images/modelo-cliente-servidor.png|Modelo Cliente-Servidor]]
 
 # Ativos Cliente-Servidor
-
 [[/images/ativos-cliente-servidor.png|Ativos da Arquitetura Cliente-Servidor]]
-
 [[/images/practice.png|Prática]] **_Domain Name System_**
 - Tradução **Domínio** -> **Endereço IP**  (Windows/Linux): Comando `nslookup`
 
 # Uniform Resource Locator
-
 [[/images/url.png|URL]]
-
 [[/images/think.png|Para Pensar]] **_World Wide Web_**
 - Diferencia os vários tipos de serviços hospedados em um mesmo domínio (_ftp.unibrasil.com.br_)
 - Servidores DNS são capazes de redirecionar _exemplo.com.br_ para _www.exemplo.com.br_
@@ -21,18 +16,16 @@
 - Acessar **unibrasil.com.br** -> Redirecionamento para **https://www.unibrasil.com.br/home-portal/** 
 
 # Hypertext Transfer Protocol
-
 [[/images/http.png|URL]]
 
 # Documento Web
-
 [[/images/html-document.png|Documento Web]]
-
 [[/images/youtube.png|Youtube]] **CTLR+Clique**
 - [A Diferenca Entre HTML, CSS e Javascript](https://youtu.be/dVMyDBXcOI4?si=Y9t1VGoUDZI5CXaN)
 
 # HTML + CSS + JavaScript
-
 [[/images/web-page.png|Página Web]]
 
+# Java Web - Servlets
+[[/images/servlets.png|Servlets]]
 
