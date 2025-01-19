@@ -31,9 +31,9 @@ Modelo cliente-servidor; elementos de uma URL; protocolo HTTP; documentos HTML c
 - Exposição de conteúdo teórico por meio de slides (wiki), recursos audiovisuais complementares (YouTube) e material disponível na Internet.
 - Atividades práticas de execução de comandos e interações com aplicação Java de exemplo.
 
-### Cronograma
-
-
+### Equipamentos
+- Computador com acesso à Internet
+- Datashow
 
 ## Bibliografia Básica
 
