@@ -14,7 +14,7 @@ Modelo Cliente-Servidor e Java Servlets
 O modelo cliente-servidor fundamenta o funcionamento de aplicações que trocam dados através da Internet. Java é uma das linguagens de programação amplamente difundida no desenvolvimento de sistemas voltados para Web. Servlets constituem os elementos básicos da linguagem para viabilizar o envio e recebimento de requisições na rede. 
 
 ## Ementa 
-Modelo cliente-servidor; elementos de um URL; protocolo HTTP; documentos HTML com CSS e JavaScript; arquitetura geral da linguagem Java para Web; Java Servlets; frameworks e ferramentas Java para programação profissional.
+Modelo cliente-servidor; elementos de uma URL; protocolo HTTP; documentos HTML com CSS e JavaScript; arquitetura geral da linguagem Java para Web; Java Servlets; frameworks e ferramentas Java para programação profissional.
 
 ## Objetivos
 
