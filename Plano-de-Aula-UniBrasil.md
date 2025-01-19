@@ -27,9 +27,13 @@ Projetos de Sistemas para Web: modelo cliente-servidor, padrão MVC, arquitetura
 - Conhecer como uma página da Web se interliga com elementos de estilo CSS e agrega comportamento dinâmico com JavaScript.
 - Desenvolver sistemas voltados para a web utilizando tecnologias Java como Servlet e JSP. 
 
+### Metodologia de Ensino
+- Exposição de conteúdo teórico por meio de slides (wiki), recursos audiovisuais complementares (YouTube) e material disponível na Internet.
+- Atividades práticas de execução de comandos e interações com aplicação Java de exemplo.
+
 ### Cronograma
 
-### Estratégias
+
 
 ## Bibliografia Básica
 
