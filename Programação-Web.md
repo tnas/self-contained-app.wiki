@@ -40,6 +40,21 @@
 # Servlet Java
 [[/images/java-servlet.png|Jav Servlet]]
 
+`
+    var servlet = new HttpServlet() {
+
+        @Override
+        protected void doGet(HttpServletRequest req, HttpServletResponse resp) {
+            try (var writer = resp.getWriter()) {
+                writer.println("<html><title>Welcome</title><body>");
+                writer.println("<h1>Bem vindos &agrave; etapa pr&aacute;tica da <b>prova did&aacute;tica</b>!</h1>");
+                writer.println("</body></html>");
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+        }
+    };
+`
 [[/images/practice.png|Prática]] **Servlets Na Prática**
 1. Baixar [Aplicação de Exemplo](https://github.com/tnas/self-contained-app/releases/tag/v1.0.0)
 2. Descompactar arquivo _self-contained-app-1.0.0.zip_ (`tar -xvf self-contained-app-1.0.0.zip`) 
