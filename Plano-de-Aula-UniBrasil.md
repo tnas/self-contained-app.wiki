@@ -19,10 +19,13 @@ Projetos de Sistemas para Web: modelo cliente-servidor, padrão MVC, arquitetura
 ## Objetivos
 
 ### Gerais
-Desenvolver a habilidade de produzir aplicações para a Web funcionais, flexíveis e versáteis utilizando tecnologias atuais.
+- Desenvolver a capacidade de localizar e avaliar tecnologias atuais e emergentes para o desenvolvimento de aplicações para a Web. 
+- Entender o funcionamento de servidores Web e como páginas e aplicações para a Web são servidas. 
 
 ### Específicos
-Desenvolver a capacidade de localizar e avaliar tecnologias atuais e emergentes para o desenvolvimento de aplicações para a Web. Entender o funcionamento de servidores Web e como páginas e aplicações para a Web são servidas. Entender a organização e como se interligam elementos que compõem uma página da Web.
+- Entender o funcionamento do mecanismo de requisições HTTP na Web. 
+- Conhecer como uma página da Web se interliga com elementos de estilo CSS e agrega comportamento dinâmico com JavaScript.
+- Desenvolver sistemas voltados para a web utilizando tecnologias Java como Servlet e JSP. 
 
 ### Cronograma
 
