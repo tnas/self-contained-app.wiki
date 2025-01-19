@@ -35,7 +35,8 @@ Modelo cliente-servidor; elementos de uma URL; protocolo HTTP; documentos HTML c
 - Computador com acesso à Internet
 - Datashow
 
-## Bibliografia Básica
-
-## Bibliografia Complementar
+## Bibliografia 
+- QIAN, K et al. Desenvolvimento Web Java. São Paulo: LTC, 2010. BASHAM, B.; SIERRA, K.; BATES, B. Use a Cabeça Servlets e JSP. Rio de Janeiro: Alta Books, 2008.
+- LUCKOW, D.H.; MELO, A.A. Programação Java para a Web. São Paulo: Novatec, 2010
+- NETO, A.S. Java na Web. Rio de Janeiro: Ciência Moderna, 2011
 
