@@ -42,7 +42,6 @@
 
 ```java
 var servlet = new HttpServlet() {
-
     @Override
     protected void doGet(HttpServletRequest req, HttpServletResponse resp) {
         try (var writer = resp.getWriter()) {
