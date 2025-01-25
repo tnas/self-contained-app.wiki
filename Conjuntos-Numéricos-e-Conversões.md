@@ -17,7 +17,7 @@ Esses sistemas binário, octal, decimal e hexadecimal são chamados de **posicio
 # Sistema Hexadecimal
 Solarized dark             |  Solarized Ocean
 :-------------------------:|:-------------------------:
-![[/images/conjuntos-numericos/sistema-hexa.png]]  |  ![[/images/conjuntos-numericos/dec-hexa-bin.png]]
+[[/images/conjuntos-numericos/sistema-hexa.png]]  |  [[/images/conjuntos-numericos/dec-hexa-bin.png]]
 
 
 
