@@ -31,7 +31,7 @@ Efetuar a **_divisão sucessiva pela base de destino_**. O número na base de de
 
 Valores Posicionais             |  Correspondência entre Sistemas
 :-------------------------:|:-------------------------:
-[[/images/conjuntos-numericos/conv-decimal-binario.png]]  |  [[/images/conjuntos-numericos/conv-decimal-binario-2.png]]
+[[/images/conjuntos-numericos/conv-decimal-binario.png]]  |  [[/images/conjuntos-numericos/conv-decimal-binario-2.jpg]]
 
 
 
