@@ -1,6 +1,6 @@
 # Sistemas de Numeração
 [[/images/conjuntos-numericos/sistema-numeracao.png|Sistema de Numeração]]
-[[/images/think.png|Para Pensar]] **Sistemas Numéricos Posicionais**
+[[/images/think.png|Para Pensar]] **Sistemas Numéricos Posicionais:**
 Esses sistemas binário, octal, decimal e hexadecimal são chamados de **posicionais** porque o algarismo tem um valor diferente de acordo com a posição que ocupa dentro do número.
 
 # Sistema Decimal
