@@ -33,6 +33,9 @@ Efetuar a **_divisão sucessiva pela base de destino_**. O número na base de de
 :-------------------------:|:-------------------------:
 [[/images/conjuntos-numericos/conv-decimal-binario.png]]  |  [[/images/conjuntos-numericos/conv-decimal-binario-2.jpg]]
 
+# Conversão Decimal - Hexadecimal
 
-
+25 = 11001             |  45 = 101101
+:-------------------------:|:-------------------------:
+[[/images/conjuntos-numericos/decimal-hexadecimal-2.pjpg]]  |  [[/images/conjuntos-numericos/decimal-hexadecimal.jpg]]
 
