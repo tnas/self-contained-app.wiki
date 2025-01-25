@@ -43,3 +43,4 @@ $53120_{10}$ = $CF80_{16}$             |  $438_{10}$ = $1B6_{16}$
 [[/images/conjuntos-numericos/binario-em-decimal.gif|Binário em Decimal]]
 
 # Conversão Hexa - Decimal
+[[/images/conjuntos-numericos/hexadec-decimal.jpg|Hexa em Decimal]]
