@@ -1,3 +1,5 @@
+![](/images/conjuntos-numericos/positivo-logo.png)
+
 # Sistemas de Numeração
 [[/images/conjuntos-numericos/sistema-numeracao.png|Sistema de Numeração]]
 [[/images/think.png|Para Pensar]] **Sistemas Numéricos Posicionais:**
