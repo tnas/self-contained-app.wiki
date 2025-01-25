@@ -11,6 +11,8 @@ Esses sistemas binário, octal, decimal e hexadecimal são chamados de **posicio
 
 # Sistema Binário
 [[/images/conjuntos-numericos/sistema-binario.png|Sistema Binário]]
+### Exemplos
+- 11001010 = 1 x $2^7$ + 1 x $2^6$ + 0 x $2^5$ + 0 x $2^4$ + 1 x $2^3$ + 0 x $2^2$ + 1 x $2^1$ + 0 x $2^0$ = 202      
 
 # Sistema Hexadecimal
 [[/images/conjuntos-numericos/sistema-hexa.png|Sistema Hexadecimal]]
