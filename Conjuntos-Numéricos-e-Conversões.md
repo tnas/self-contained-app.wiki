@@ -29,7 +29,7 @@ Valores Posicionais             |  Correspondência entre Sistemas
 [[/images/think.png|Para Pensar]] **Decimal para Qualquer Base Numérica:**
 Efetuar a **_divisão sucessiva pela base de destino_**. O número na base de destino corresponderá ao agrupamento do último quociente seguido pelos restos das divisões.
 
-Valores Posicionais             |  Correspondência entre Sistemas
+25 = 11001             |  45 = 101101
 :-------------------------:|:-------------------------:
 [[/images/conjuntos-numericos/conv-decimal-binario.png]]  |  [[/images/conjuntos-numericos/conv-decimal-binario-2.jpg]]
 
