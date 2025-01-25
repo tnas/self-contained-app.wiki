@@ -40,9 +40,6 @@ $53120_{10}$ = $CF80_{16}$             |  $438_{10}$ = $1B6_{16}$
 [[/images/conjuntos-numericos/decimal-hexadecimal-2.jpg]]  |  [[/images/conjuntos-numericos/decimal-hexadecimal.jpg]]
 
 # Conversão Binário - Decimal
-| Operação| Descrição |
-| --- | --- |
-| Listar número em base binária | 1  0  1  1  0  1 |
-| Definir expoentes em base 2 | $2^5$ $2^4$ $2^3$ $2^2$ $2^1$ $2^0$ |
+[[/images/conjuntos-numericos/binario-em-decimal.gif|Binário em Decimal]]
 
 # Conversão Hexa - Decimal
