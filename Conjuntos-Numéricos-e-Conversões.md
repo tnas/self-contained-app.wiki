@@ -35,7 +35,7 @@ Efetuar a **_divisão sucessiva pela base de destino_**. O número na base de de
 
 # Conversão Decimal - Hexadecimal
 
-$\(53120\)_{10}$ = $\(CF80\)_{16}$             |  $\(438\)_{10}$ = $\(1B6\)_{16}$
+$53120_{10}$ = $CF80_{16}$             |  $438_{10}$ = $1B6_{16}$
 :-------------------------:|:-------------------------:
 [[/images/conjuntos-numericos/decimal-hexadecimal-2.jpg]]  |  [[/images/conjuntos-numericos/decimal-hexadecimal.jpg]]
 
