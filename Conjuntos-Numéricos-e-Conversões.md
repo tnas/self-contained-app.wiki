@@ -26,6 +26,6 @@ Valores Posicionais             |  Correspondência entre Sistemas
 - 3E0 = 3 x $16^2$ + E x $16^1$ + 0 x $16^0$ = 3 x 256 + 14 x 16 + 0 x 1 = 992
 
 # Conversão Binário - Decimal
-
+[[/images/conjuntos-numericos/conv-decimal-binario.png|Conversão Decimal Binário]]
 
 
