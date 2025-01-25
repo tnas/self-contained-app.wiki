@@ -16,3 +16,5 @@ Esses sistemas binário, octal, decimal e hexadecimal são chamados de **posicio
 
 # Sistema Hexadecimal
 [[/images/conjuntos-numericos/sistema-hexa.png|Sistema Hexadecimal]]
+[[/images/conjuntos-numericos/dec-hexa-bin.png|Sistemas Dec Hexa Bin]]
+
