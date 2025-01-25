@@ -18,6 +18,10 @@ Esses sistemas binário, octal, decimal e hexadecimal são chamados de **posicio
 Valores Posicionais             |  Correspondência entre Sistemas
 :-------------------------:|:-------------------------:
 [[/images/conjuntos-numericos/sistema-hexa.png]]  |  [[/images/conjuntos-numericos/dec-hexa-bin.png]]
+
+[[/images/think.png|Para Pensar]] **Sistema Hexadecimal:**
+- É usado na informática porque os computadores costumam utilizar o _byte_ como unidade básica de memória e, com um _byte_ é possível representar 256 valores possíveis. Isso abrange todo o alfabeto (maiúscula e minúsculas), os números e vários caracteres especiais.
+- Cada algarismo hexadecimal corresponde a um número binário de 4 bits.
 ### Exemplos
 - 3E0 = 3 x $16^2$ + E x $16^1$ + 0 x $16^0$ = 3 x 256 + 14 x 16 + 0 x 1 = 992
 
