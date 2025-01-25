@@ -40,7 +40,7 @@ $53120_{10}$ = $CF80_{16}$             |  $438_{10}$ = $1B6_{16}$
 [[/images/conjuntos-numericos/decimal-hexadecimal-2.jpg]]  |  [[/images/conjuntos-numericos/decimal-hexadecimal.jpg]]
 
 # Binário | Hexa -> Decimal
-Binário para Decimal             |  Hexa para Decimal
+Binário para Decimal             |  Hexadecimal para Decimal
 :-------------------------:|:-------------------------:
 [[/images/conjuntos-numericos/binario-em-decimal.gif]]  |  [[/images/conjuntos-numericos/hexadec-decimal.jpg]]
 
