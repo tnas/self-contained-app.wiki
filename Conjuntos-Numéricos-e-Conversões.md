@@ -29,6 +29,10 @@ Valores Posicionais             |  Correspondência entre Sistemas
 [[/images/think.png|Para Pensar]] **Decimal para Qualquer Base Numérica:**
 Efetuar a **_divisão sucessiva pela base de destino_**. O número na base de destino corresponderá ao agrupamento do último quociente seguido pelos restos das divisões.
 
-[[/images/conjuntos-numericos/conv-decimal-binario.png|Conversão Decimal Binário]]
+Valores Posicionais             |  Correspondência entre Sistemas
+:-------------------------:|:-------------------------:
+[[/images/conjuntos-numericos/conv-decimal-binario.png]]  |  [[/images/conjuntos-numericos/conv-decimal-binario-2.png]]
+
+
 
 
