@@ -18,7 +18,8 @@ Esses sistemas binário, octal, decimal e hexadecimal são chamados de **posicio
 Valores Posicionais             |  Correspondência entre Sistemas
 :-------------------------:|:-------------------------:
 [[/images/conjuntos-numericos/sistema-hexa.png]]  |  [[/images/conjuntos-numericos/dec-hexa-bin.png]]
-
+### Exemplos
+- 3E0 = 3 x $16^2$ + E x $16^1$ + 0 x $16^0$ = 3 x 256 + 14 x 16 + 0 x 1 = 992
 
 
 
