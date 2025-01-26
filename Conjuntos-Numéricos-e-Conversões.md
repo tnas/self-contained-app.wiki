@@ -1,5 +1,5 @@
 # Plano de Aula
-- Arquivo para download: [Plano de Aula](files/Plano_de_Aula_Positivo.pdf)
+- Arquivo para download: [Plano de Aula](files/Plano_Aula_Positivo.pdf)
 
 # Sistemas de Numeração
 [[/images/conjuntos-numericos/sistema-numeracao.png|Sistema de Numeração]]
