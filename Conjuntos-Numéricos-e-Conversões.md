@@ -1,3 +1,6 @@
+# Plano de Aula
+- Arquivo para download: [Plano de Aula](files/conjuntos-numericos/Plano_de_Aula.pdf)
+
 # Sistemas de Numeração
 [[/images/conjuntos-numericos/sistema-numeracao.png|Sistema de Numeração]]
 [[/images/think.png|Para Pensar]] **Sistemas Numéricos Posicionais:**
