@@ -47,6 +47,8 @@ Binário para Decimal             |  Hexadecimal para Decimal
 :-------------------------:|:-------------------------:
 [[/images/conjuntos-numericos/binario-em-decimal.gif]]  |  [[/images/conjuntos-numericos/hexadec-decimal.jpg]]
 
+[[/images/www.png|Website]] [Conversor Binário - Decimal - Hexadecimal](https://www.mathsisfun.com/binary-decimal-hexadecimal-converter.html)
+
 # Conversão Hexa <-> Binário
 Hexa (21) -> Binário (00100001)             |  Binário (01000110) -> Hexa (46)
 :-------------------------:|:-------------------------:
